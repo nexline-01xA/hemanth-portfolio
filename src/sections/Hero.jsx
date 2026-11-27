@@ -10,7 +10,7 @@ export default function Hero() {
       <div className="home-intro">
         <p className="home-role">Computer Science undergraduate.<br />Focused on AI/ML and software systems.</p>
         <p>I work on AI applications, backend services, and model evaluation. Here are my projects, papers, and the details behind them.</p>
-        <div className="home-actions"><a className="btn btn--primary" href="/work/">View projects ↗</a><a className="text-link" href={SITE.resumeUrl} target="_blank" rel="noopener noreferrer">Download résumé ↓</a></div>
+        <div className="home-actions"><a className="btn btn--primary" href="/work/">View projects ↗</a><a className="text-link" href={SITE.resumeUrl} download={SITE.resumeFileName}>Download résumé ↓</a></div>
         <div className="home-profiles"><a href={SITE.github}>GitHub ↗</a><a href={SITE.linkedin}>LinkedIn ↗</a><a href={SITE.leetcode}>LeetCode ↗</a></div>
       </div>
       <figure className="systems-figure"><div className="systems-figure__head"><span>01 / PROCESSING ARCHITECTURE</span><span>LIVE 3D</span></div><SceneCanvas variant="system" /><figcaption><span>Input → processing → storage</span><span>Conceptual study</span></figcaption></figure>

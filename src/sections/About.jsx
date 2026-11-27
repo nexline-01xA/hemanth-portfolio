@@ -18,7 +18,7 @@ export default function About() {
           <p>I’m a Computer Science (AI &amp; ML) undergraduate in Hyderabad. I build across the stack: models, APIs, data pipelines, and the infrastructure that turns an idea into a working system.</p>
           <p>My recent projects cover connected workspaces, document processing, financial controls, and multi-agent workflows. My papers examine model routing and cross-dataset evaluation.</p>
           <div className="about-focus"><span>LLM systems</span><span>AI infrastructure</span><span>Applied research</span></div>
-          <a className="text-link" href={SITE.resumeUrl} target="_blank" rel="noopener noreferrer">Download résumé <IconArrowRight /></a>
+          <a className="text-link" href={SITE.resumeUrl} download={SITE.resumeFileName}>Download résumé <IconArrowRight /></a>
         </div>
       </div>
     </section>

@@ -50,7 +50,7 @@ export default function Nav({ paused, onToggleMotion }) {
               <span className="motion-bars" data-paused={paused} aria-hidden="true"><i /><i /><i /></span>
               <span>{paused ? "Motion off" : "Motion on"}</span>
             </button>
-            <a className="nav__contact" href={SITE.resumeUrl}>Résumé <IconArrowRight /></a>
+            <a className="nav__contact" href={SITE.resumeUrl} download={SITE.resumeFileName}>Download résumé <IconArrowRight /></a>
             <button
               type="button"
               className="nav__menu-btn"

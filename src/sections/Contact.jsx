@@ -28,8 +28,8 @@ export default function Contact() {
           <a className="btn" href={SITE.orcid} target="_blank" rel="noopener noreferrer">
             <IconOrcid /> ORCID
           </a>
-          <a className="btn" href={SITE.resumeUrl} target="_blank" rel="noopener noreferrer">
-            <IconFileText /> Resume
+          <a className="btn" href={SITE.resumeUrl} download={SITE.resumeFileName}>
+            <IconFileText /> Download résumé
           </a>
         </div>
 

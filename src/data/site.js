@@ -16,7 +16,7 @@ export const SITE = {
   linkedin: "https://www.linkedin.com/in/hemanth-n-854969363/",
   orcid: "https://orcid.org/0009-0002-2571-2752",
   orcidId: "0009-0002-2571-2752",
-  resumeUrl: "/Hemanth-Nomula-Resume.pdf",
+  resumeUrl: "/Hemanth-Nomula-Resume.pdf?v=20261127",
   resumeFileName: "Hemanth-Nomula-Resume.pdf",
 };
 
