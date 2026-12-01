@@ -11,7 +11,7 @@ export const FLAGSHIP_PROJECTS = [
     size: "medium",
     category: "AI Systems Engineering",
     status: "In Development",
-    statusDetail: "The public GitHub repository currently contains a LICENSE file only. The implementation described here is not available for public source review.",
+    statusDetail: "The beta source is available on GitHub. Real Google OAuth and AI-provider acceptance testing remain separate from the automated test suite.",
     problem: "Knowledge work is scattered across email, calendar, task trackers, documents and meeting notes \u2014 each its own silo of context.",
     approach: "Built a Next.js frontend and layered FastAPI service on PostgreSQL/Alembic, with cookie-based authentication, CSRF protection and separate Google OAuth flows for Gmail, Calendar and Drive. The assistant can retrieve synchronized records and cite source material; a deterministic Gmail brief also works without an AI key.",
     architectureStages: [
@@ -149,7 +149,7 @@ export const FLAGSHIP_PROJECTS = [
       "Firestore and Pub/Sub have designed integration points, exercised via local/deterministic fallbacks in testing \u2014 not described as connected to live GCP resources",
     ],
     implementation: "The hardest part was proving the safety boundary rather than asserting it \u2014 physical-control actions needed to be structurally absent, not conditionally blocked.",
-    verification: "The public README reports 106 backend tests, including failure recovery, idempotency, provider validation and safety checks. Google network calls are mocked. This is the repository-documented count, not a newly executed test run.",
+    verification: "107 backend tests passed locally, including failure recovery, idempotency, provider validation and safety checks. Google network calls are mocked in the provider tests; live Gemini remains unverified.",
     results: [
       "7 specialised agents plus 1 deterministic Safety Governor, each with interchangeable local-deterministic and real-Gemini execution paths",
       "Forced-failure recovery verified: retries via idempotency key with zero duplicate incidents created",
